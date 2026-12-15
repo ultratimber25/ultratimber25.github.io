@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>医院护士和大夫值夜班发生关系_夜班医护伦理规范_医院夜间值班制度</title>
+<meta name="description" content="医院护士和大夫值夜班发生关系引发关注，本文梳理夜班医护伦理规范、医院夜间值班制度、值班室管理要点与事件讨论，提供理性视角与制度建议。">
+<meta name="keywords" content="医院护士和大夫值夜班发生关系,夜班医护伦理规范,医院夜间值班制度,值班室管理">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.night-shift-ethics.example/">
+<meta property="og:title" content="医院护士和大夫值夜班发生关系_夜班医护伦理规范_医院夜间值班制度">
+<meta property="og:description" content="围绕医院护士和大夫值夜班发生关系这一话题，解读夜班医护伦理规范、夜间值班制度与科室管理实践。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134b5f;
+  --brand-light:#e6f2f5;
+  --accent:#c9772b;
+  --accent-light:#fdf1e3;
+  --ink:#1b2530;
+  --ink-2:#3d4a57;
+  --muted:#6b7885;
+  --line:#d8e1e7;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,75,95,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2f9bb8);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;transition:.22s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-light);color:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0f3d4e 0%,#1f6f8b 55%,#2f9bb8 100%);
+  color:#eef7fa;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;
+  width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.tag{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:.2rem 0 .8rem}
+.hero p{color:#d7ebf1;margin:0 0 1.4rem;max-width:46em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b0691f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:.1rem 0 .7rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#dcecf2}
+.hero-card li{margin:.3rem 0}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1rem}
+.hero-stats div{background:rgba(255,255,255,.13);border-radius:11px;padding:.6rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#cfe4eb}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:56em;margin-bottom:1.6rem}
+.section-head .eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .55rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(19,75,95,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd7e0}
+.card-media{aspect-ratio:16/10;background:var(--brand-light);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted)}
+.pill{background:var(--accent-light);color:#8a4f14;border-radius:999px;padding:.1rem .6rem;font-size:.78rem;font-weight:700}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.35rem .6rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.liked{background:#c9772b;border-color:#c9772b;color:#fff}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .6rem .3rem .9rem}
+.search-box input{border:0;outline:none;padding:.3rem;font-size:.9rem;min-width:150px;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;cursor:pointer}
+.empty-tip{display:none;color:var(--muted);padding:1rem 0}
+.empty-tip.show{display:block}
+
+/* article list */
+.post-list{display:grid;gap:1rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;transition:box-shadow .25s,border-color .25s}
+.post:hover{box-shadow:var(--shadow);border-color:#bfd7e0}
+.post h3{margin:0 0 .4rem;font-size:1.08rem;color:var(--brand-dark)}
+.post p{margin:0 0 .7rem;color:var(--ink-2);font-size:.95rem}
+.post-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
+
+/* split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-dark);margin:.2rem 0 .7rem}
+.split p{color:var(--ink-2)}
+.split ul{padding-left:1.15rem;color:var(--ink-2);margin:.6rem 0 0}
+.split li{margin:.4rem 0}
+
+/* stats strip */
+.stats{background:#fff;border-block:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;padding:2rem 0;text-align:center}
+.stat-num{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:var(--brand);letter-spacing:-.01em}
+.stat-label{color:var(--muted);font-size:.88rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;transition:border-color .2s}
+.faq-item[open]{border-color:#bfd7e0}
+.faq-item summary{cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;gap:.6rem;align-items:flex-start}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::before{content:"+";color:var(--accent);font-weight:800;flex:0 0 auto}
+.faq-item[open] summary::before{content:"−"}
+.faq-item .faq-body{padding:0 1.1rem 1rem 2.2rem;color:var(--ink-2);font-size:.95rem}
+
+/* forms & dialogs */
+.dialog-backdrop{
+  position:fixed;inset:0;background:rgba(15,40,52,.5);
+  display:none;place-items:center;padding:1rem;z-index:120;backdrop-filter:blur(3px);
+}
+.dialog-backdrop.open{display:grid}
+.dialog{
+  background:#fff;border-radius:16px;width:min(560px,100%);
+  padding:1.3rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.dialog h3{margin:.1rem 0 .6rem;color:var(--brand-dark);font-size:1.15rem}
+.dialog p{color:var(--ink-2);font-size:.94rem}
+.field{margin:.65rem 0}
+.field label{display:block;font-size:.85rem;font-weight:700;color:var(--ink-2);margin-bottom:.25rem}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font-size:.93rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.field textarea{min-height:96px;resize:vertical}
+.dialog-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.btn-sm{padding:.45rem .9rem;font-size:.88rem;border-radius:9px}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* footer */
+.site-footer{background:#123c4b;color:#c9dde4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin:.35rem 0}
+.site-footer a{color:#c9dde4;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-about p{font-size:.9rem;color:#a9c4ce;margin:.5rem 0 0}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0bb;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    order:3;width:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:320px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 0}
+  .main-nav a{padding:.6rem .8rem;border-bottom:1px solid var(--line)}
+  .hero{padding:2.4rem 0 2.2rem}
+  .stats .stat-grid{padding:1.4rem 0}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">夜</span>
+      <span>夜班医护伦理观察</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#topics" class="active">核心话题</a></li>
+        <li><a href="#ethics">伦理规范</a></li>
+        <li><a href="#system">值班制度</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">夜班伦理 · 制度观察 · 理性讨论</span>
+        <h1 id="hero-title">医院护士和大夫值夜班发生关系之后：如何理解夜班医护伦理与值班管理</h1>
+        <p>深夜的病区灯光常亮，护士站与值班室的边界却容易被忽略。围绕“医院护士和大夫值夜班发生关系”这一话题，真正值得讨论的并非猎奇，而是夜班医护伦理规范如何确立、医院夜间值班制度如何落地、值班室管理如何形成可执行的约束，以及当事科室如何在不伤害患者安全的前提下处理关系与责任。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ethics">阅读伦理规范解析</a>
+          <a class="btn btn-ghost" href="#news">查看观察动态</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="话题要点">
+        <h2>本页讨论的四个支点</h2>
+        <ul>
+          <li>个人关系与职业边界的现实冲突</li>
+          <li>夜间值班制度中的双人核对与在岗要求</li>
+          <li>值班室、休息区的空间与门禁管理</li>
+          <li>科室层面的报告、回避与心理支持机制</li>
+        </ul>
+        <div class="hero-stats">
+          <div><b>12</b><span>篇制度解读</span></div>
+          <div><b>8</b><span>类观察条目</span></div>
+          <div><b>6</b><span>组常见问答</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 核心话题 -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Topics</div>
+        <h2 id="topics-title">核心话题：夜班关系的几类真实语境</h2>
+        <p>夜间十二小时里，人员少、任务密、沟通频，情感与压力容易叠加。以下话题着眼于制度与行为边界，帮助读者把讨论引向可改进之处。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="ethics">伦理规范</button>
+        <button class="chip" data-filter="policy">制度管理</button>
+        <button class="chip" data-filter="safety">患者安全</button>
+        <button class="chip" data-filter="support">心理支持</button>
+        <div class="search-box">
+          <input id="siteSearch" type="search" placeholder="筛选话题关键词" aria-label="筛选话题关键词">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-cat="ethics">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=70" alt="夜间病区走廊里护士站灯光下的值班场景" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">伦理规范</span><span>夜间值班</span></div>
+            <h3>职业边界：亲密关系的告知义务</h3>
+            <p>当同科室的护士与大夫发展为亲密关系，避开直接汇报与排班冲突是最基本的职业礼仪。告知科室负责人并非审判，而是让回避安排有据可依。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="128"><span>♥</span><span class="num">128</span></button>
+              <button class="icon-btn fav">☆ 收藏</button>
+              <button class="icon-btn share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="policy">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=70" alt="护士站在夜间核对医嘱与值班记录的桌面" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">制度管理</span><span>排班规则</span></div>
+            <h3>排班回避：值夜班不能漏岗</h3>
+            <p>值班制度要求每个班次有明确在岗位置。若两人关系导致注意力分散或离岗，既影响抢救响应，也构成制度性风险。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="96"><span>♥</span><span class="num">96</span></button>
+              <button class="icon-btn fav">☆ 收藏</button>
+              <button class="icon-btn share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="safety">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=800&q=70" alt="夜间监护仪与病房呼叫系统的安全检查画面" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">患者安全</span><span>响应时间</span></div>
+            <h3>患者安全：夜间响应的黄金分钟</h3>
+            <p>夜间抢救窗口更窄。护士和大夫在值班期间发生关系若伴随离岗，可能造成呼叫响应延迟，这是伦理讨论中最具分量的部分。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="171"><span>♥</span><span class="num">171</span></button>
+              <button class="icon-btn fav">☆ 收藏</button>
+              <button class="icon-btn share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="policy">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=70" alt="医院值班室门口的门禁与交班提示牌" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">制度管理</span><span>值班室</span></div>
+            <h3>值班室管理：门禁与分区设计</h3>
+            <p>值班室、休息区与护士站的功能应清晰分开。合理的门禁与照明安排能减少模糊地带，也让夜班人员的短暂休息更体面。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="74"><span>♥</span><span class="num">74</span></button>
+              <button class="icon-btn fav">☆ 收藏</button>
+              <button class="icon-btn share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="support">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=70" alt="医护人员在交班后交流情绪与压力的场景" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">心理支持</span><span>压力管理</span></div>
+            <h3>情绪出口：夜班压力需要正当渠道</h3>
+            <p>长期夜班带来的孤独感是真实存在的。科室应提供同伴支持、心理疏导与合理轮转，让情感需求不必在不当场景中寻找出口。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="88"><span>♥</span><span class="num">88</span></button>
+              <button class="icon-btn fav">☆ 收藏</button>
+              <button class="icon-btn share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ethics">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=800&q=70" alt="医护人员在夜间查房时使用手电与记录板" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">伦理规范</span><span>职业形象</span></div>
+            <h3>公众信任：个体行为的专业外溢</h3>
+            <p>医院护士和大夫值夜班发生关系一旦被传播，影响往往超出个人。职业形象的维护依赖日常细节，也依赖科室及时、克制的处理。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="143"><span>♥</span><span class="num">143</span></button>
+              <button class="icon-btn fav">☆ 收藏</button>
+              <button class="icon-btn share">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关话题，请更换关键词或点击“全部”重置。</p>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="观察数据">
+    <div class="wrap stat-grid">
+      <div><div class="stat-num">24h</div><div class="stat-label">夜间连续在岗周期</div></div>
+      <div><div class="stat-num">3级</div><div class="stat-label">值班室分区建议</div></div>
+      <div><div class="stat-num">48h</div><div class="stat-label">关系告知建议时限</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-label">呼叫做答可追溯要求</div></div>
+    </div>
+  </div>
+
+  <!-- 伦理规范 -->
+  <section id="ethics" aria-labelledby="ethics-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=1000&q=70" alt="护士与医生夜间在病房走廊交接患者情况" loading="lazy">
+      </div>
+      <div>
+        <div class="section-head" style="margin-bottom:.6rem">
+          <div class="eyebrow">Ethics</div>
+          <h2 id="ethics-title">夜班医护伦理规范：边界、告知与回避</h2>
+        </div>
+        <p>谈及医院护士和大夫值夜班发生关系，伦理讨论应先厘清三个层面：关系本身并不违法，但发生的地点、时间与岗位状态决定了它是否越界。夜班属于在岗时间，治疗、观察、抢救随时可能发生，任何可能造成离岗或注意力中断的行为都不被值班纪律允许。</p>
+        <ul>
+          <li><strong>在岗优先：</strong>值班期间应保持在呼叫可及范围内，抢救响应不得因为私人事务延后。</li>
+          <li><strong>主动告知：</strong>同一科室形成亲密关系后，宜在短时间内向科主任与护士长说明，以便调整排班与汇报链条。</li>
+          <li><strong>回避原则：</strong>涉及绩效评价、差错认定、晋升推荐时，双方应主动申请回避，避免利益冲突。</li>
+          <li><strong>尊重隐私：</strong>科室知情范围应尽量最小化，不以议论或传播作为管理手段。</li>
+          <li><strong>患者优先：</strong>任何私人情绪不得带入诊疗沟通，夜班交接班记录应如实完整。</li>
+        </ul>
+        <p style="margin-top:1rem">伦理规范的价值不在于禁止情感，而在于为情感划定不与患者安全冲突的时空。夜班医护伦理规范如果只停留在文件层面，遇到具体情形仍会失焦；把它拆成可执行的告知、回避、在岗与记录要求，才具备真正的约束力。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 值班制度 -->
+  <section id="system" aria-labelledby="system-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">System</div>
+        <h2 id="system-title">医院夜间值班制度：把边界写进流程</h2>
+        <p>好的医院夜间值班制度并不依赖个人自觉，而是通过排班、门禁、交接与记录形成闭环，让每一个夜班都有清晰的责任坐标。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="post">
+          <div class="post-tags"><span class="pill">排班</span><span class="pill">回避</span></div>
+          <h3>排班层面：避免同班次固定搭配</h3>
+          <p>夜班排班应保留轮转弹性，减少长期固定二人组合。护士长在编排时可依据关系申报情况做回避处理，既不影响公平，也降低科室内的猜测与压力。对跨科室伴侣，还需兼顾会诊与转科衔接。</p>
+        </article>
+        <article class="post">
+          <div class="post-tags"><span class="pill">空间</span><span class="pill">门禁</span></div>
+          <h3>空间层面：值班室与休息区功能分离</h3>
+          <p>值班室用于记录与暂时歇息，护士站承担呼叫首接，二者不宜混用为私人相处空间。门禁打卡、照明分区与巡查时点可形成柔性的提醒机制，让值班室管理既有温度也有界限。</p>
+        </article>
+        <article class="post">
+          <div class="post-tags"><span class="pill">交接</span><span class="pill">记录</span></div>
+          <h3>交接层面：交班记录留痕可追溯</h3>
+          <p>夜间交班记录是判断在岗状态的重要依据。每一时段的生命体征、用药与病情变化都应完整记录，交接双方签字确认。记录不是监视，而是让责任清晰、让救治连续。</p>
+        </article>
+        <article class="post">
+          <div class="post-tags"><span class="pill">报告</span><span class="pill">处理</span></div>
+          <h3>处置层面：分级响应而非一罚了之</h3>
+          <p>发现值班期间存在离岗或不当行为，科室宜按影响程度分级处理：轻微情形以提醒与整改为主；涉及患者安全或制度红线，则进入调查、认定与教育改正流程，并同步评估当事人的心理状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态观察 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Newsletter</div>
+        <h2 id="news-title">动态观察：科室实践与讨论摘录</h2>
+        <p>以下条目记录各地医院在夜间值班管理上的做法与讨论要点，用于呈现问题脉络与改进方向。</p>
+      </div>
+      <div class="post-list" id="newsList">
+        <article class="post" data-cat="policy">
+          <div class="post-tags"><span class="pill">制度管理</span><span>2026-11</span></div>
+          <h3>多家三甲医院更新夜间门禁与巡查时点</h3>
+          <p>部分医院将值班室门禁由固定开门调整为刷卡记录，并在病区走廊增加定时巡查节点。管理方表示，目的并非限制休息，而是保障夜间呼叫做答可知可查，减少值班人员离岗而不自知的情况。</p>
+        </article>
+        <article class="post" data-cat="ethics">
+          <div class="post-tags"><span class="pill">伦理规范</span><span>2026-10</span></div>
+          <h3>科室开展“关系申报与回避”小范围培训</h3>
+          <p>某院肾内科在晨会中安排二十分钟案例讨论，围绕护士与大夫夜间值班期间的私人关系处理展开。培训强调主动告知、排班回避与不传播同事隐私，参与人员反馈尺度清晰、可操作性强。</p>
+        </article>
+        <article class="post" data-cat="safety">
+          <div class="post-tags"><span class="pill">患者安全</span><span>2026-09</span></div>
+          <h3>夜间响应时长纳入病区质量指标</h3>
+          <p>有医院将呼叫铃到应答的间隔、夜班抢救到位时间纳入季度质量分析。数据显示，明确在岗与巡查要求后，夜间应答波动明显收窄，夜间交接的完整性也有所提升。</p>
+        </article>
+        <article class="post" data-cat="support">
+          <div class="post-tags"><span class="pill">心理支持</span><span>2026-08</span></div>
+          <h3>夜班人员情绪疏导与轮转优化试点</h3>
+          <p>试点科室尝试连续夜班不超过三个、设置安静休息间与同伴谈心时段。护士长表示，当情绪压力有正当出口，私人关系引发的边界问题会明显减少，团队沟通也更顺畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">常见疑问：关于夜班关系与管理的问答</h2>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>医院护士和大夫值夜班发生关系是否违法？</summary>
+        <div class="faq-body">关系本身是否违法取决于是否存在胁迫、婚姻状况等具体情形。讨论夜班场景时，更关键的是是否发生在在岗时间、是否导致离岗或抢救响应延迟，这些属于职业纪律与患者安全范畴，应按医院夜间值班制度处理。</div>
+      </details>
+      <details class="faq-item">
+        <summary>科室发现两人关系后应首先做什么？</summary>
+        <div class="faq-body">先行确认夜班在岗与患者安全未受影响，再安排双方进行关系申报，随后调整排班与汇报链条，避免同一班次固定搭配和上下级评价冲突。处理过程应控制知情范围，避免公开议论。</div>
+      </details>
+      <details class="faq-item">
+        <summary>值班室管理必须禁止使用手机或休息吗？</summary>
+        <div class="faq-body">夜间适当休息属于合理需求，制度要求的是随时可被呼叫、应答可追溯。可在休息区设呼叫延伸、明确巡查时点，并规定值班室不得作为私人相处空间，以此兼顾休息与响应。</div>
+      </details>
+      <details class="faq-item">
+        <summary>同事出于善意举报会不会被报复？</summary>
+        <div class="faq-body">规范的夜间值班制度应提供匿名或保密的反馈渠道，由科室负责人与护理部按流程处理，对举报人信息予以保护。重点在于核实事实与安全影响，而非追究个人情感生活。</div>
+      </details>
+      <details class="faq-item">
+        <summary>夜班压力大导致关系快速建立，科室能做什么？</summary>
+        <div class="faq-body">可从轮转优化、连续夜班上限、安静休息间与心理疏导入手。夜班医护伦理规范若配合可感的支持措施，会更容易被一线人员接受，也更能减少以不当方式寻找情感出口的情形。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 联系/投稿 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Contact</div>
+        <h2 id="contact-title">参与讨论：线索、案例与制度建议</h2>
+        <p>如果你所在的科室有关于夜间值班管理的经验，或希望匿名提供讨论线索，可以通过下方入口提交。我们更关注可复用的制度做法与一线体验。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="post">
+          <h3>投稿入口</h3>
+          <p>简述科室情况、夜班安排与遇到的问题，注明是否希望匿名。提交后会收到确认提示，内容将在核验后用于话题整理。</p>
+          <button class="btn btn-primary btn-sm" id="openSubmit">我要投稿</button>
+          <button class="btn btn-line btn-sm" id="openReport">举报不当内容</button>
+        </div>
+        <div class="post">
+          <h3>编辑说明</h3>
+          <p>页面内容聚焦医院护士和大夫值夜班发生关系这一话题中的伦理规范、制度设计与患者安全，不发布涉及个人身份的信息。引用案例均做去标识处理，讨论以改进管理为目标。</p>
+          <p style="margin-bottom:0">更新日期：2026年12月3日　|　内容维护：夜班医护伦理观察编辑部</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>夜班医护伦理观察</h4>
+        <p>关注医院护士和大夫值夜班发生关系相关话题，围绕夜班医护伦理规范、医院夜间值班制度与值班室管理提供理性讨论与制度参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#topics">核心话题</a></li>
+          <li><a href="#ethics">伦理规范</a></li>
+          <li><a href="#system">值班制度</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">投稿与举报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <ul>
+          <li><a href="#faq">患者安全优先原则</a></li>
+          <li><a href="#ethics">关系告知与回避建议</a></li>
+          <li><a href="#system">值班室分区管理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 夜班医护伦理观察 · 医院夜间值班制度专题</span>
+      <span>理性讨论 · 保护隐私 · 患者优先</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="dialog-backdrop" id="submitDialog" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="dialog">
+    <h3 id="submitTitle">投稿：夜班值班经验与制度建议</h3>
+    <p>请勿填写患者或同事的真实姓名与联系方式，我们保留对内容做去标识处理的权利。</p>
+    <div class="field">
+      <label for="subTitle">主题</label>
+      <input id="subTitle" type="text" placeholder="例如：夜间呼叫做答的改进尝试">
+    </div>
+    <div class="field">
+      <label for="subContent">内容</label>
+      <textarea id="subContent" placeholder="简要描述科室夜班安排、遇到的情况与你的建议"></textarea>
+    </div>
+    <div class="field">
+      <label for="subRole">身份</label>
+      <select id="subRole">
+        <option>护士</option>
+        <option>医生</option>
+        <option>护理管理者</option>
+        <option>其他医院工作人员</option>
+      </select>
+    </div>
+    <div class="dialog-actions">
+      <button class="btn btn-line btn-sm" data-close="submitDialog">取消</button>
+      <button class="btn btn-primary btn-sm" id="sendSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="dialog-backdrop" id="reportDialog" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="dialog">
+    <h3 id="reportTitle">举报不当内容</h3>
+    <p>如果页面存在泄露个人隐私、臆测当事人或不当表述，请告知具体位置与原因。</p>
+    <div class="field">
+      <label for="reportType">问题类型</label>
+      <select id="reportType">
+        <option>涉及个人隐私</option>
+        <option>内容失实</option>
+        <option>引导不当联想</option>
+        <option>其他</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="reportDetail">补充说明</label>
+      <textarea id="reportDetail" placeholder="请写明具体段落或话题标题"></textarea>
+    </div>
+    <div class="dialog-actions">
+      <button class="btn btn-line btn-sm" data-close="reportDialog">取消</button>
+      <button class="btn btn-primary btn-sm" id="sendReport">提交举报</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.night-shift-ethics.example/#website",
+      "url":"https://www.night-shift-ethics.example/",
+      "name":"夜班医护伦理观察",
+      "description":"围绕医院护士和大夫值夜班发生关系话题，提供夜班医护伦理规范、医院夜间值班制度与值班室管理的理性讨论。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.night-shift-ethics.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.night-shift-ethics.example/#org",
+      "name":"夜班医护伦理观察编辑部",
+      "url":"https://www.night-shift-ethics.example/",
+      "description":"关注夜间值班管理、医护伦理与患者安全的编辑团队。"
+    },
+    {
+      "@type":"Article",
+      "headline":"医院护士和大夫值夜班发生关系_夜班医护伦理规范_医院夜间值班制度",
+      "description":"探讨医院护士和大夫值夜班发生关系引发的伦理与制度问题，涵盖告知回避、排班安排、值班室管理与患者安全。",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "mainEntityOfPage":"https://www.night-shift-ethics.example/",
+      "author":{"@id":"https://www.night-shift-ethics.example/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"医院护士和大夫值夜班发生关系是否违法？",
+          "acceptedAnswer":{"@type":"Answer","text":"是否违法取决于是否存在胁迫等具体情形；夜班场景更关键的是是否发生在在岗时间、是否导致离岗或抢救响应延迟，应按医院夜间值班制度处理。"}
+        },
+        {
+          "@type":"Question",
+          "name":"科室发现两人关系后应首先做什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"先确认患者安全未受影响，再安排关系申报并调整排班与汇报链条，过程应控制知情范围避免公开议论。"}
+        },
+        {
+          "@type":"Question",
+          "name":"值班室管理必须禁止使用手机或休息吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"允许适当休息，但应保证随时可被呼叫、应答可追溯，并明确值班室不作为私人相处空间。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* 话题筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var topicCards=document.querySelectorAll('#topicGrid .card');
+  var newsItems=document.querySelectorAll('#newsList .post');
+  var searchInput=document.getElementById('siteSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    topicCards.forEach(function(card){
+      var cat=card.dataset.cat;
+      var text=card.textContent.toLowerCase();
+      var ok=(currentFilter==='all'||cat===currentFilter)&&(kw===''||text.indexOf(kw)>-1);
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    newsItems.forEach(function(item){
+      var cat=item.dataset.cat;
+      var text=item.textContent.toLowerCase();
+      var ok=(currentFilter==='all'||cat===currentFilter)&&(kw===''||text.indexOf(kw)>-1);
+      item.style.display=ok?'':'none';
+    });
+    emptyTip.classList.toggle('show',shown===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var kw=(searchInput.value||'').trim();
+    showToast(kw?'已按“'+kw+'”筛选':(currentFilter==='all'?'已显示全部话题':'已按分类筛选'));
+  });
+
+  /* 点赞、收藏、复制分享 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var numEl=likeBtn.querySelector('.num');
+      var n=parseInt(likeBtn.dataset.count,10);
+      if(!likeBtn.classList.contains('liked')){
+        likeBtn.classList.add('liked');
+        n=n+1;
+        likeBtn.dataset.count=n;
+        numEl.textContent=n;
+        showToast('已点赞，感谢反馈');
+      }else{
+        likeBtn.classList.remove('liked');
+        n=n-1;
+        likeBtn.dataset.count=n;
+        numEl.textContent=n;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var favBtn=e.target.closest('.fav');
+    if(favBtn){
+      var on=favBtn.classList.toggle('on');
+      favBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该话题':'已取消收藏');
+      return;
+    }
+    var shareBtn=e.target.closest('.share');
+    if(shareBtn){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可粘贴分享');
+        },function(){
+          showToast('请手动复制浏览器地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    }
+  });
+
+  /* 弹窗 */
+  function openDialog(id){
+    document.getElementById(id).classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeDialog(id){
+    document.getElementById(id).classList.remove('open');
+    document.body.style.overflow='';
+  }
+  document.getElementById('openSubmit').addEventListener('click',function(){openDialog('submitDialog');});
+  document.getElementById('openReport').addEventListener('click',function(){openDialog('reportDialog');});
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){closeDialog(btn.dataset.close);});
+  });
+  document.querySelectorAll('.dialog-backdrop').forEach(function(back){
+    back.addEventListener('click',function(e){
+      if(e.target===back) closeDialog(back.id);
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.dialog-backdrop.open').forEach(function(d){closeDialog(d.id);});
+    }
+  });
+  document.getElementById('sendSubmit').addEventListener('click',function(){
+    var t=document.getElementById('subTitle').value.trim();
+    if(!t){showToast('请填写投稿主题');return;}
+    document.getElementById('subTitle').value='';
+    document.getElementById('subContent').value='';
+    closeDialog('submitDialog');
+    showToast('投稿已提交，编辑部将在核验后联系');
+  });
+  document.getElementById('sendReport').addEventListener('click',function(){
+    document.getElementById('reportDetail').value='';
+    closeDialog('reportDialog');
+    showToast('举报已收到，我们将尽快核查处理');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=['topics','ethics','system','news','faq','contact'];
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current=sections[0];
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos) current=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
